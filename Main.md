@@ -1,7 +1,7 @@
 # Welcome to our Meetup wiki!
 ---
 ## Problem
-At Georgia Tech, when it comes to the Exam period, most of the students are struggling to get through the material needed for the test. The need of group study before the test becomes more and more transparent since many students believe that having a chance to prepare for the test with other people has significantly increased the performance of the test. The problem we are facing is the lack of the means to organize an efficient group for students to review the material for the test.
+* At Georgia Tech, when it comes to the Exam period, most of the students are struggling to get through the material needed for the test. The need of group study before the test becomes more and more transparent since many students believe that having a chance to prepare for the test with other people has significantly increased the performance of the test. The problem we are facing is the lack of the means to organize an efficient group for students to review the material for the test.
 ---
 ## Solution/Technology
 * **Current Solution**
